@@ -9,4 +9,4 @@
 
 **Stats**
 
-![GitHub Stats](https://raw.githubusercontent.com/Rhizobium-gits/github-trophies/main/svg/stats-light.svg)
+![GitHub Stats](https://raw.githubusercontent.com/Rhizobium-gits/Rhizobium-gits/main/stats/svg/stats-light.svg)
