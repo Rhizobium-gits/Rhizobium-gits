@@ -1,0 +1,46 @@
+name: Generate Stats Card
+
+# 🐱 Same mechanism as Rhizobium-gits/github-trophies: rebuild the stats card SVGs every 6 hours into stats/svg/
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "stats/config.json"
+      - "stats/scripts/generate.js"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats-card
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+
+      # 🐱 generate.js only uses Node's built-ins, so there is nothing to npm install
+      - name: Generate SVG
+        env:
+          # 🐱 GH_TOKEN (the same personal key as github-trophies) when it is set here, otherwise this repo's built-in key
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node stats/scripts/generate.js
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add stats/svg/
+          git diff --cached --quiet && exit 0
+          git commit -m "Update stats cards"
+          # 🐱 the README may have been edited while this ran
+          git pull --rebase --quiet
+          git push
