@@ -1,14 +1,17 @@
 name: Generate Stats Card
 
-# 🐱 Same mechanism as Rhizobium-gits/github-trophies: rebuild the stats card SVGs every 6 hours into stats/svg/
+# 🐱 Keeps Rhizobium-gits's stats card in stats/svg/ of this repo, every 6 hours.
+# 🐱 With a GH_TOKEN secret here, it builds the card itself (same generator as github-trophies).
+# 🐱 Without one, it copies the cards github-trophies builds with its own GH_TOKEN, so the numbers stay the same.
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "30 1-23/6 * * *"
   workflow_dispatch:
   push:
     paths:
       - "stats/config.json"
       - "stats/scripts/generate.js"
+      - ".github/workflows/stats-card.yml"
 
 permissions:
   contents: write
@@ -20,19 +23,32 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    env:
+      HAS_KEY: ${{ secrets.GH_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v5
 
       - uses: actions/setup-node@v5
+        if: env.HAS_KEY == 'true'
         with:
           node-version: "22"
 
       # 🐱 generate.js only uses Node's built-ins, so there is nothing to npm install
       - name: Generate SVG
+        if: env.HAS_KEY == 'true'
         env:
-          # 🐱 GH_TOKEN (the same personal key as github-trophies) when it is set here, otherwise this repo's built-in key
-          GITHUB_TOKEN: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
         run: node stats/scripts/generate.js
+
+      - name: Copy the cards from github-trophies
+        if: env.HAS_KEY != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p stats/svg
+          for f in $(gh api repos/Rhizobium-gits/github-trophies/contents/svg --jq '.[].name | select(endswith(".svg"))'); do
+            curl -fsSL "https://raw.githubusercontent.com/Rhizobium-gits/github-trophies/main/svg/$f" -o "stats/svg/$f"
+          done
 
       - name: Commit and push
         run: |
