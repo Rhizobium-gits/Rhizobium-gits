@@ -6,7 +6,3 @@
 - [Top 100 Downloaded Articles](https://www.nature.com/collections/ghbjijhbci) — Physics Top 8 of 2024 (*Scientific Reports*, Nature Portfolio)
 
 **Info**: [tsuba.times](https://tsubatimes.com) 
-
-**Stats**
-
-![GitHub Stats](https://raw.githubusercontent.com/Rhizobium-gits/Rhizobium-gits/main/stats/svg/stats-light.svg)
