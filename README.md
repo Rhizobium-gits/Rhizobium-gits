@@ -16,9 +16,6 @@
 <a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="52" height="52" align="left"/></a>
 **Visual Studio Marketplace**<br>
 [tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato)
-<br clear="left"/>
-
-<div align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Rhizobium-gits&theme=dark&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff"/>
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rhizobium-gits&theme=default&hide_border=true&background=ffffff&stroke=0969da&ring=0969da&fire=0969da" alt="GitHub streak"/>
