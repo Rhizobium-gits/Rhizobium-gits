@@ -6,7 +6,7 @@
 **・**[Nakatani RIES Fellowships](https://www.nakatani-foundation.jp/) — 2026 (*Nakatani Foundation*, Internship at [Georgia Institute of Technology, BME](https://bme.gatech.edu/))<br>
 **・**[Top 100 Downloaded Articles](https://www.nature.com/collections/ghbjijhbci) — Physics Top 8 of 2024 (*Scientific Reports*, Nature Portfolio)
 
-**Published On**<br>
+**On Marketplaces**<br>
 <a href="https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/appstore" alt="App Store" title="App Store" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[Tsubasa SATO](https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268)　
 <a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato)
 
