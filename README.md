@@ -1,13 +1,10 @@
 ### Rhizobium-gits 🎄
 **Bio:** Undergraduate at the Faculty of Environmental Information(B2), [Keio University (SFC)](https://www.sfc.keio.ac.jp/). Member of Intestinal Microbiota Group, [Institute for Advanced Biosciences (IAB), Keio University](https://www.iab.keio.ac.jp/). Technical Assistant at the Division of Biological Data Science, Department of Computational and Systems Biology, Medical Research Institute (MRi), [Institute of Science Tokyo](https://www.isct.ac.jp/). Research Student at the Networked Biophotonics Ota Laboratory, Research Center for Advanced Science and Technology (RCAST), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/). Director at [ADvance Lab](https://adlab.lne.st). Founder of [Auralune Technologies Studio](https://auralune.tech/). *Nature to Tech, Tech to Nature.*
 
-**Notable Awards/Fellowships**<br>
+**Notable Awards/Fellowships/Ranking**<br>
 **・**[Top 3% of Vercel deployers](https://vercel.com/) — 2026 (*Vercel Inc.*, 1,489 deployments in Jun-Nov<br>
 **・**[Nakatani RIES Fellowships](https://www.nakatani-foundation.jp/) — 2026 (*Nakatani Foundation*, Internship at [Georgia Institute of Technology, BME](https://bme.gatech.edu/)<br>
 **・**[Top 100 Downloaded Articles](https://www.nature.com/collections/ghbjijhbci) — Physics Top 8 of 2024 (*Scientific Reports*, Nature Portfolio)
-
-**Ranking**<br>
-<b>・</b>Top 3% of Vercel deployers (*[Vercel](https://vercel.com/)*)
 
 **Published On**<br>
 <a href="https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/appstore" alt="App Store" title="App Store" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[Tsubasa SATO](https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268) — [Room to Breathe: Focus Island](https://apps.apple.com/jp/app/room-to-breathe-focus-island/id6840854056) · [Hotaru: AI management](https://apps.apple.com/jp/app/hotaru-ai-management/id6839321266)<br>
