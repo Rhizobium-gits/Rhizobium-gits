@@ -2,19 +2,27 @@
 
 **Bio:** Undergraduate at the Faculty of Environmental Information(B2), [Keio University (SFC)](https://www.sfc.keio.ac.jp/). Member of Intestinal Microbiota Group, [Institute for Advanced Biosciences (IAB), Keio University](https://www.iab.keio.ac.jp/). Technical Assistant at the Division of Biological Data Science, Department of Computational and Systems Biology, Medical Research Institute (MRi), [Institute of Science Tokyo](https://www.isct.ac.jp/). Research Student at the Networked Biophotonics Ota Laboratory, Research Center for Advanced Science and Technology (RCAST), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/). Director at [ADvance Lab](https://adlab.lne.st). Founder of [Auralune Technologies Studio](https://auralune.tech/). *Nature to Tech, Tech to Nature.*
 
-**Notable Awards/Fellowships/Ranking**<br>
+### Notable Awards/Fellowships/Ranking
 **・**[Top 3% of Vercel deployers](https://vercel.com/) — 2026 (*Vercel Inc.*, 1,489 deployments in Jan-Nov)<br>
 **・**[Nakatani RIES Fellowships](https://www.nakatani-foundation.jp/) — 2026 (*Nakatani Foundation*, Internship at [Georgia Institute of Technology, BME](https://bme.gatech.edu/))<br>
 **・**[Top 100 Downloaded Articles](https://www.nature.com/collections/ghbjijhbci) — Physics Top 8 of 2024 (*Scientific Reports*, Nature Portfolio)
 
-**On Marketplaces**<br>
-<a href="https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/appstore" alt="App Store" title="App Store" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[Tsubasa SATO](https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268)　
-<a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato)
+### On Marketplaces
+<a href="https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/appstore" alt="App Store" title="App Store" width="52" height="52" align="left"/></a>
+**App Store**<br>
+[Tsubasa SATO](https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268)
+<br clear="left"/>
+
+<a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="52" height="52" align="left"/></a>
+**Visual Studio Marketplace**<br>
+[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato)
+<br clear="left"/>
+
 <div align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rhizobium-gits&theme=dark&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff"/>
 </div>
 
-**Proficient In**<br>
+### Proficient In
 Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 3D modeling · image processing<br>
 <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/></a>
@@ -35,7 +43,7 @@ Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="40" height="40"/></a>
 <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="40" height="40"/></a>
 
-**Languages I've Used**<br>
+### Languages I've Used
 <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" title="Swift" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/objectivec" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/objectivec/objectivec-plain.svg" alt="Objective-C" title="Objective-C" width="40" height="40"/></a>
 <a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="40" height="40"/></a>
@@ -57,7 +65,7 @@ Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="PowerShell" title="PowerShell" width="40" height="40"/></a>
 <a href="https://www.latex-project.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/latex" alt="LaTeX" title="LaTeX" width="40" height="40"/></a>
 
-**Frameworks &amp; Tools I've Used**<br>
+### Frameworks &amp; Tools I've Used
 <a href="https://developer.apple.com/swiftui/" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/swiftui/swiftui-96x96_2x.png" alt="SwiftUI" title="SwiftUI" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/uikit" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/uikit/uikit-96x96_2x.png" alt="UIKit" title="UIKit" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/appkit" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/appkit/appkit-96x96_2x.png" alt="AppKit" title="AppKit" width="40" height="40"/></a>
