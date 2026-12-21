@@ -28,6 +28,7 @@ Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40"/></a>
 <a href="https://lisp-lang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/commonlisp/000000/ffffff" alt="Common Lisp" title="Common Lisp" width="40" height="40"/></a>
 <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/gnubash" alt="Bash / Shell" title="Bash / Shell" width="40" height="40"/></a>
+<a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="PowerShell" title="PowerShell" width="40" height="40"/></a>
 <a href="https://www.latex-project.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/latex" alt="LaTeX" title="LaTeX" width="40" height="40"/></a>
 <a href="https://qiime2.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/qiime2/logos/master/vector/qiime2-square.svg" alt="QIIME 2" title="QIIME 2" width="40" height="40"/></a>
 <a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg" alt="Blender" title="Blender" width="40" height="40"/></a>
@@ -47,7 +48,6 @@ Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://soliditylang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/solidity/363636/ffffff" alt="Solidity" title="Solidity" width="40" height="40"/></a>
 <a href="https://julialang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/julia/julia-original.svg" alt="Julia" title="Julia" width="40" height="40"/></a>
 <a href="https://www.lua.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/lua/000080/ffffff" alt="Lua" title="Lua" width="40" height="40"/></a>
-<a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="PowerShell" title="PowerShell" width="40" height="40"/></a>
 
 ### Frameworks &amp; Tools I've Used
 <a href="https://developer.apple.com/swiftui/" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/swiftui/swiftui-96x96_2x.png" alt="SwiftUI" title="SwiftUI" width="40" height="40"/></a>
