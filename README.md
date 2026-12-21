@@ -5,20 +5,17 @@
 **・**[Nakatani RIES Fellowships](https://www.nakatani-foundation.jp/) — 2026 (*Nakatani Foundation*, Internship at [Georgia Institute of Technology, BME](https://bme.gatech.edu/)<br>
 **・**[Top 100 Downloaded Articles](https://www.nature.com/collections/ghbjijhbci) — Physics Top 8 of 2024 (*Scientific Reports*, Nature Portfolio)
 
+**Ranking**<br>
+<b>・</b>Top 3% of Vercel deployers (*[Vercel](https://vercel.com/)*)
+
+**Published On**<br>
+<a href="https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/appstore" alt="App Store" title="App Store" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[Tsubasa SATO](https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268) — [Room to Breathe: Focus Island](https://apps.apple.com/jp/app/room-to-breathe-focus-island/id6840854056) · [Hotaru: AI management](https://apps.apple.com/jp/app/hotaru-ai-management/id6839321266)<br>
+<a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato) — [Shonan Vibes](https://marketplace.visualstudio.com/items?itemName=tsubasato.shonan-vibes)
+
 **Proficient In**<br>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/></a>
-<a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" title="Swift" width="40" height="40"/></a>
-<a href="https://developer.apple.com/swiftui/" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/swiftui/swiftui-96x96_2x.png" alt="SwiftUI" title="SwiftUI" width="40" height="40"/></a>
 <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40"/></a>
-<a href="https://www.latex-project.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/latex" alt="LaTeX" title="LaTeX" width="40" height="40"/></a>
-<a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40"/></a>
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/pandas/150458/ffffff" alt="pandas" title="pandas" width="40" height="40"/></a>
-<a href="https://matplotlib.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="40" height="40"/></a>
-<a href="https://www.tidyverse.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/tidyverse/1A162D/ffffff" alt="tidyverse" title="tidyverse" width="40" height="40"/></a>
 <a href="https://qiime2.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/qiime2/logos/master/vector/qiime2-square.svg" alt="QIIME 2" title="QIIME 2" width="40" height="40"/></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/></a>
-<a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/github/181717/ffffff" alt="GitHub" title="GitHub" width="40" height="40"/></a>
+<a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="40" height="40"/></a>
 
 **Languages I've Used**<br>
 <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/></a>
@@ -119,11 +116,9 @@
 <a href="https://playwright.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="40" height="40"/></a>
 <a href="https://pptr.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/puppeteer/puppeteer-original.svg" alt="Puppeteer" title="Puppeteer" width="40" height="40"/></a>
 <a href="https://vercel.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/vercel/000000/ffffff" alt="Vercel" title="Vercel" width="40" height="40"/></a>
-<a href="https://developer.apple.com/app-store-connect/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/appstore" alt="App Store Connect" title="App Store Connect" width="40" height="40"/></a>
 <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" title="Unity" width="40" height="40"/></a>
 <a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg" alt="Blender" title="Blender" width="40" height="40"/></a>
 <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="40" height="40"/></a>
-<a href="https://developers.line.biz/en/services/messaging-api/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/line" alt="LINE Messaging API" title="LINE Messaging API" width="40" height="40"/></a>
 <a href="https://www.anthropic.com/claude" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claude/claude-original.svg" alt="Claude" title="Claude" width="40" height="40"/></a>
 <a href="https://openai.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/Rhizobium-gits/Rhizobium-gits/main/icons/openai.svg" alt="OpenAI" title="OpenAI" width="40" height="40"/></a>
 <a href="https://ai.google.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini" title="Gemini" width="40" height="40"/></a>
