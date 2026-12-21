@@ -5,19 +5,7 @@
 ### Notable Awards/Fellowships/Ranking
 **・**[Top 3% of Vercel deployers](https://vercel.com/) — 2026 (*Vercel Inc.*, 1,489 deployments in Jan-Nov)<br>
 **・**[Nakatani RIES Fellowships](https://www.nakatani-foundation.jp/) — 2026 (*Nakatani Foundation*, Internship at [Georgia Institute of Technology, BME](https://bme.gatech.edu/))<br>
-**・**[Top 100 Downloaded Articles](https://www.nature.com/collections/ghbjijhbci) — Physics Top 8 of 2024 (*Scientific Reports*, Nature Portfolio)
-
-### On Marketplaces
-<a href="https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/appstore" alt="App Store" title="App Store" width="52" height="52" align="left"/></a>
-**App Store**<br>
-[Tsubasa SATO](https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268)
-<br clear="left"/>
-
-<a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="52" height="52" align="left"/></a>
-**Visual Studio Marketplace**<br>
-[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato)
-<br clear="left"/>
-
+**・**[Top 100 Downloaded Articles](https://www.nature.com/collections/ghbjijhbci) — Physics Top 8 of 2024 (*Scientific Reports*, Nature Portfolio)<br>
 <div align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Rhizobium-gits&theme=dark&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff"/>
@@ -104,5 +92,16 @@ Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://pytest.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="pytest" title="pytest" width="40" height="40"/></a>
 <a href="https://playwright.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="40" height="40"/></a>
 <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" title="Unity" width="40" height="40"/></a>
+
+### On Marketplaces
+<a href="https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/appstore" alt="App Store" title="App Store" width="52" height="52" align="left"/></a>
+**App Store**<br>
+[Tsubasa SATO](https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268)
+<br clear="left"/>
+
+<a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="52" height="52" align="left"/></a>
+**Visual Studio Marketplace**<br>
+[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato)
+<br clear="left"/>
 
 **Info**: [tsuba.times](https://tsubatimes.com)
