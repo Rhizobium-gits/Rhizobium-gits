@@ -79,11 +79,13 @@
 <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40"/></a>
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/pandas/150458/ffffff" alt="pandas" title="pandas" width="40" height="40"/></a>
 <a href="https://scipy.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/scipy" alt="SciPy" title="SciPy" width="40" height="40"/></a>
+<a href="https://numba.pydata.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/numba" alt="Numba" title="Numba" width="40" height="40"/></a>
 <a href="https://matplotlib.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="40" height="40"/></a>
 <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/seaborn/seaborn-original.svg" alt="seaborn" title="seaborn" width="40" height="40"/></a>
 <a href="https://plotly.com/python/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/plotly/plotly-original.svg" alt="Plotly" title="Plotly" width="40" height="40"/></a>
 <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="40" height="40"/></a>
 <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="40" height="40"/></a>
+<a href="https://docs.jax.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/jax-ml/jax/main/images/jax_logo.svg" alt="JAX" title="JAX" height="40"/></a>
 <a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" alt="Hugging Face" title="Hugging Face" width="40" height="40"/></a>
 <a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="40" height="40"/></a>
 <a href="https://python-pillow.github.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/python-pillow/pillow-logo/main/pillow-logo-248x250.png" alt="Pillow" title="Pillow" width="40" height="40"/></a>
@@ -93,6 +95,7 @@
 <a href="https://jupyter.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="40" height="40"/></a>
 <a href="https://streamlit.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" title="Streamlit" width="40" height="40"/></a>
 <a href="https://www.tidyverse.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/tidyverse/1A162D/ffffff" alt="tidyverse" title="tidyverse" width="40" height="40"/></a>
+<a href="https://biopython.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/biopython/biopython/master/Doc/images/biopython_logo_s.png" alt="Biopython" title="Biopython" height="40"/></a>
 <a href="https://bioconductor.org/packages/phyloseq/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/bioconductor" alt="Bioconductor (phyloseq)" title="Bioconductor (phyloseq)" width="40" height="40"/></a>
 <a href="https://qiime2.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/qiime2/logos/master/vector/qiime2-square.svg" alt="QIIME 2" title="QIIME 2" width="40" height="40"/></a>
 
