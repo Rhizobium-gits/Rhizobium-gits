@@ -1,7 +1,4 @@
 ### Rhizobium-gits 🎄
-<div align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rhizobium-gits&theme=dark&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff"/>
-</div>
 
 **Bio:** Undergraduate at the Faculty of Environmental Information(B2), [Keio University (SFC)](https://www.sfc.keio.ac.jp/). Member of Intestinal Microbiota Group, [Institute for Advanced Biosciences (IAB), Keio University](https://www.iab.keio.ac.jp/). Technical Assistant at the Division of Biological Data Science, Department of Computational and Systems Biology, Medical Research Institute (MRi), [Institute of Science Tokyo](https://www.isct.ac.jp/). Research Student at the Networked Biophotonics Ota Laboratory, Research Center for Advanced Science and Technology (RCAST), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/). Director at [ADvance Lab](https://adlab.lne.st). Founder of [Auralune Technologies Studio](https://auralune.tech/). *Nature to Tech, Tech to Nature.*
 
@@ -13,7 +10,9 @@
 **On Marketplaces**<br>
 <a href="https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/appstore" alt="App Store" title="App Store" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[Tsubasa SATO](https://apps.apple.com/jp/developer/tsubasa-sato/id6839321268)　
 <a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato)
-
+<div align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rhizobium-gits&theme=dark&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff"/>
+</div>
 **Proficient In**<br>
 Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/></a>
