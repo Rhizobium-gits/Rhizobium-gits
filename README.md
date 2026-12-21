@@ -1,5 +1,5 @@
 ### Rhizobium-gits 🎄
-https://github.com/Rhizobium-gits/shonan-vibes/blob/main/media/screenshots/day-ribbon.png
+![The editor's colors through one day on the Shonan coast, from midnight to midnight](https://github.com/Rhizobium-gits/shonan-vibes/blob/main/media/screenshots/day-ribbon.png)<br>
 **Bio:** Undergraduate at the Faculty of Environmental Information(B2), [Keio University (SFC)](https://www.sfc.keio.ac.jp/). Member of Intestinal Microbiota Group, [Institute for Advanced Biosciences (IAB), Keio University](https://www.iab.keio.ac.jp/). Technical Assistant at the Division of Biological Data Science, Department of Computational and Systems Biology, Medical Research Institute (MRi), [Institute of Science Tokyo](https://www.isct.ac.jp/). Research Student at the Networked Biophotonics Ota Laboratory, Research Center for Advanced Science and Technology (RCAST), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/). Director at [ADvance Lab](https://adlab.lne.st). Founder of [Auralune Technologies Studio](https://auralune.tech/). *Nature to Tech, Tech to Nature.*<br>
 **Info**: [tsuba.times](https://tsubatimes.com)
 
