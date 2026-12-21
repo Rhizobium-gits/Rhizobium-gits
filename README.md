@@ -11,7 +11,7 @@
 <a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato)
 
 **Proficient In**<br>
-Life sciences: genome &amp; microbiome analysis · statistical physics (energy landscape analysis)<br>
+Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/></a>
 <a href="https://www.tidyverse.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/tidyverse/1A162D/ffffff" alt="tidyverse" title="tidyverse" width="40" height="40"/></a>
 <a href="https://bioconductor.org/packages/phyloseq/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/bioconductor" alt="Bioconductor (phyloseq)" title="Bioconductor (phyloseq)" width="40" height="40"/></a>
