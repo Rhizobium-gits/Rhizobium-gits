@@ -13,8 +13,15 @@
 <a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato) — [Shonan Vibes](https://marketplace.visualstudio.com/items?itemName=tsubasato.shonan-vibes)
 
 **Proficient In**<br>
+Genome &amp; microbiome analysis · Statistical physics (energy landscape analysis)<br>
 <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/></a>
+<a href="https://www.tidyverse.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/tidyverse/1A162D/ffffff" alt="tidyverse" title="tidyverse" width="40" height="40"/></a>
+<a href="https://bioconductor.org/packages/phyloseq/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/bioconductor" alt="Bioconductor (phyloseq)" title="Bioconductor (phyloseq)" width="40" height="40"/></a>
 <a href="https://qiime2.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/qiime2/logos/master/vector/qiime2-square.svg" alt="QIIME 2" title="QIIME 2" width="40" height="40"/></a>
+<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/></a>
+<a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40"/></a>
+<a href="https://scipy.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/scipy" alt="SciPy" title="SciPy" width="40" height="40"/></a>
+<a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="40" height="40"/></a>
 <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="40" height="40"/></a>
 
 **Languages I've Used**<br>
