@@ -19,7 +19,10 @@
 <br clear="left"/>
 
 <div align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rhizobium-gits&theme=dark&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Rhizobium-gits&theme=dark&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff"/>
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rhizobium-gits&theme=default&hide_border=true&background=ffffff&stroke=0969da&ring=0969da&fire=0969da&currStreakLabel=0969da" alt="GitHub streak"/>
+  </picture>
 </div>
 
 ### Proficient In
