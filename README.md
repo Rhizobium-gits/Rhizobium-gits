@@ -11,11 +11,13 @@
 <a href="https://marketplace.visualstudio.com/publishers/tsubasato" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Marketplace" title="Visual Studio Marketplace" width="40" height="40" align="absmiddle"/></a>&nbsp;&nbsp;[tsubasato](https://marketplace.visualstudio.com/publishers/tsubasato)
 
 **Proficient In**<br>
-Genome &amp; microbiome analysis · Statistical physics (energy landscape analysis)<br>
+Life sciences: genome &amp; microbiome analysis · statistical physics (energy landscape analysis)<br>
 <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/></a>
 <a href="https://www.tidyverse.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/tidyverse/1A162D/ffffff" alt="tidyverse" title="tidyverse" width="40" height="40"/></a>
 <a href="https://bioconductor.org/packages/phyloseq/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/bioconductor" alt="Bioconductor (phyloseq)" title="Bioconductor (phyloseq)" width="40" height="40"/></a>
 <a href="https://qiime2.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/qiime2/logos/master/vector/qiime2-square.svg" alt="QIIME 2" title="QIIME 2" width="40" height="40"/></a>
+<a href="https://www.nextflow.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/nextflow" alt="Nextflow" title="Nextflow" width="40" height="40"/></a>
+<a href="https://biopython.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/biopython/biopython/master/Doc/images/biopython_logo_s.png" alt="Biopython" title="Biopython" height="40"/></a>
 <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/></a>
 <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40"/></a>
 <a href="https://scipy.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/scipy" alt="SciPy" title="SciPy" width="40" height="40"/></a>
@@ -43,7 +45,6 @@ Genome &amp; microbiome analysis · Statistical physics (energy landscape analys
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/pandas/150458/ffffff" alt="pandas" title="pandas" width="40" height="40"/></a>
 <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="40" height="40"/></a>
 <a href="https://docs.jax.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/jax-ml/jax/main/images/jax_logo.svg" alt="JAX" title="JAX" height="40"/></a>
-<a href="https://www.nextflow.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/nextflow" alt="Nextflow" title="Nextflow" width="40" height="40"/></a>
 <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" title="Unity" width="40" height="40"/></a>
 <a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg" alt="Blender" title="Blender" width="40" height="40"/></a>
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/></a>
