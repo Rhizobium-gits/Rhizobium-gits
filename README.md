@@ -16,6 +16,7 @@
 
 **Proficient In**<br>
 Life sciences: genome &amp; microbiome analysis · statistical physics<br>
+3D modeling · image processing<br>
 <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"/></a>
 <a href="https://www.tidyverse.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/tidyverse/1A162D/ffffff" alt="tidyverse" title="tidyverse" width="40" height="40"/></a>
 <a href="https://bioconductor.org/packages/phyloseq/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/bioconductor" alt="Bioconductor (phyloseq)" title="Bioconductor (phyloseq)" width="40" height="40"/></a>
@@ -29,6 +30,9 @@ Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://matplotlib.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="40" height="40"/></a>
 <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="40" height="40"/></a>
 <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="40" height="40"/></a>
+<a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg" alt="Blender" title="Blender" width="40" height="40"/></a>
+<a href="https://derivative.ca/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/Rhizobium-gits/Rhizobium-gits/main/icons/touchdesigner.svg" alt="TouchDesigner" title="TouchDesigner" width="40" height="40"/></a>
+<a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="40" height="40"/></a>
 <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="40" height="40"/></a>
 
 **Languages I've Used**<br>
@@ -73,7 +77,6 @@ Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://vercel.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/vercel/000000/ffffff" alt="Vercel" title="Vercel" width="40" height="40"/></a>
 <a href="https://docs.jax.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/jax-ml/jax/main/images/jax_logo.svg" alt="JAX" title="JAX" height="40"/></a>
 <a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" alt="Hugging Face" title="Hugging Face" width="40" height="40"/></a>
-<a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="40" height="40"/></a>
 <a href="https://jupyter.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="40" height="40"/></a>
 <a href="https://streamlit.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" title="Streamlit" width="40" height="40"/></a>
 <a href="https://www.anthropic.com/claude" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claude/claude-original.svg" alt="Claude" title="Claude" width="40" height="40"/></a>
@@ -90,6 +93,5 @@ Life sciences: genome &amp; microbiome analysis · statistical physics<br>
 <a href="https://pytest.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="pytest" title="pytest" width="40" height="40"/></a>
 <a href="https://playwright.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="40" height="40"/></a>
 <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" title="Unity" width="40" height="40"/></a>
-<a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg" alt="Blender" title="Blender" width="40" height="40"/></a>
 
 **Info**: [tsuba.times](https://tsubatimes.com)
