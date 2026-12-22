@@ -34,9 +34,10 @@
 <a href="https://www.flashforge.com/download-center" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/flashforge/000000/ffffff" alt="FlashPrint (Flashforge)" title="FlashPrint (Flashforge)" width="40" height="40"/></a>
 <a href="https://derivative.ca/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/Rhizobium-gits/Rhizobium-gits/main/icons/touchdesigner.svg" alt="TouchDesigner" title="TouchDesigner" width="40" height="40"/></a>
 
-### Languages I've Used | iOS &amp; macOS apps · Unity · systems programming · databases · smart contracts · scientific computing · scripting<br>
+### Languages I've Used | iOS &amp; macOS apps · Flutter · Unity · systems programming · databases · smart contracts · scientific computing · scripting<br>
 <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" title="Swift" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/objectivec" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/objectivec/objectivec-plain.svg" alt="Objective-C" title="Objective-C" width="40" height="40"/></a>
+<a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" title="Dart" width="40" height="40"/></a>
 <a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="40" height="40"/></a>
 <a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40"/></a>
 <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="40" height="40"/></a>
@@ -47,7 +48,7 @@
 <a href="https://julialang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/julia/julia-original.svg" alt="Julia" title="Julia" width="40" height="40"/></a>
 <a href="https://www.lua.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/lua/000080/ffffff" alt="Lua" title="Lua" width="40" height="40"/></a>
 
-### Frameworks &amp; Tools I've Used | Apple platforms · web · bioinformatics · data science &amp; ML · AI / LLM · dev &amp; ops · 3D &amp; games<br>
+### Frameworks &amp; Tools I've Used | Apple platforms · Flutter · web · bioinformatics · data science &amp; ML · AI / LLM · dev &amp; ops · 3D &amp; games<br>
 <a href="https://developer.apple.com/swiftui/" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/swiftui/swiftui-96x96_2x.png" alt="SwiftUI" title="SwiftUI" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/uikit" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/uikit/uikit-96x96_2x.png" alt="UIKit" title="UIKit" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/appkit" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/appkit/appkit-96x96_2x.png" alt="AppKit" title="AppKit" width="40" height="40"/></a>
@@ -56,6 +57,7 @@
 <a href="https://developer.apple.com/icloud/cloudkit/" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/cloudkit/cloudkit-96x96_2x.png" alt="CloudKit" title="CloudKit" width="40" height="40"/></a>
 <a href="https://developer.apple.com/storekit/" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/storekit/storekit-96x96_2x.png" alt="StoreKit" title="StoreKit" width="40" height="40"/></a>
 <a href="https://developer.apple.com/widgets/" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/widgetkit/widgetkit-96x96_2x.png" alt="WidgetKit" title="WidgetKit" width="40" height="40"/></a>
+<a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter" width="40" height="40"/></a>
 <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="40" height="40"/></a>
 <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="40" height="40"/></a>
 <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="40" height="40"/></a>
