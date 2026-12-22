@@ -50,7 +50,7 @@
 <a href="https://www.gnu.org/software/emacs/manual/elisp.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/emacs/emacs-original.svg" alt="Emacs Lisp" title="Emacs Lisp" width="40" height="40"/></a>
 <a href="https://processing.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/processing/processing-original.svg" alt="Processing" title="Processing" width="40" height="40"/></a>
 
-### Frameworks &amp; Tools I've Used | Apple platforms · Flutter · web · bioinformatics · data science &amp; ML · AI / LLM &amp; local models · dev &amp; ops · 3D &amp; games<br>
+### Frameworks &amp; Tools I've Used | Apple platforms · Flutter · web · bioinformatics · data science &amp; ML · AI / LLM &amp; local models · dev &amp; ops · design · 3D &amp; games<br>
 <a href="https://developer.apple.com/swiftui/" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/swiftui/swiftui-96x96_2x.png" alt="SwiftUI" title="SwiftUI" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/uikit" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/uikit/uikit-96x96_2x.png" alt="UIKit" title="UIKit" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/appkit" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/appkit/appkit-96x96_2x.png" alt="AppKit" title="AppKit" width="40" height="40"/></a>
@@ -101,6 +101,7 @@
 <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40"/></a>
 <a href="https://pytest.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="pytest" title="pytest" width="40" height="40"/></a>
 <a href="https://playwright.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="40" height="40"/></a>
+<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="40" height="40"/></a>
 <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" title="Unity" width="40" height="40"/></a>
 
 ### On Marketplaces
