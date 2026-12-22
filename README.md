@@ -50,7 +50,7 @@
 <a href="https://www.gnu.org/software/emacs/manual/elisp.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/emacs/emacs-original.svg" alt="Emacs Lisp" title="Emacs Lisp" width="40" height="40"/></a>
 <a href="https://processing.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/processing/processing-original.svg" alt="Processing" title="Processing" width="40" height="40"/></a>
 
-### Frameworks &amp; Tools I've Used | Apple platforms · Flutter · web · bioinformatics · data science &amp; ML · AI / LLM · dev &amp; ops · 3D &amp; games<br>
+### Frameworks &amp; Tools I've Used | Apple platforms · Flutter · web · bioinformatics · data science &amp; ML · AI / LLM &amp; local models · dev &amp; ops · 3D &amp; games<br>
 <a href="https://developer.apple.com/swiftui/" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/swiftui/swiftui-96x96_2x.png" alt="SwiftUI" title="SwiftUI" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/uikit" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/uikit/uikit-96x96_2x.png" alt="UIKit" title="UIKit" width="40" height="40"/></a>
 <a href="https://developer.apple.com/documentation/appkit" target="_blank" rel="noreferrer"><img src="https://developer.apple.com/assets/elements/icons/appkit/appkit-96x96_2x.png" alt="AppKit" title="AppKit" width="40" height="40"/></a>
@@ -88,7 +88,9 @@
 <a href="https://www.anthropic.com/claude" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claude/claude-original.svg" alt="Claude" title="Claude" width="40" height="40"/></a>
 <a href="https://openai.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/Rhizobium-gits/Rhizobium-gits/main/icons/openai.svg" alt="OpenAI" title="OpenAI" width="40" height="40"/></a>
 <a href="https://ai.google.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini" title="Gemini" width="40" height="40"/></a>
+<a href="https://developer.nvidia.com/nemotron" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/nvidia" alt="NVIDIA Nemotron" title="NVIDIA Nemotron" width="40" height="40"/></a>
 <a href="https://ollama.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ollama/000000/ffffff" alt="Ollama" title="Ollama" width="40" height="40"/></a>
+<a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/ggml-org/llama-brand/master/logo/svg/icon/icon-dark-bg.svg" alt="llama.cpp" title="llama.cpp" width="40" height="40"/></a>
 <a href="https://modelcontextprotocol.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/modelcontextprotocol/000000/ffffff" alt="Model Context Protocol" title="Model Context Protocol" width="40" height="40"/></a>
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/></a>
 <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40"/></a>
