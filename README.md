@@ -90,6 +90,7 @@
 <a href="https://ai.google.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini" title="Gemini" width="40" height="40"/></a>
 <a href="https://developer.nvidia.com/nemotron" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/nvidia" alt="NVIDIA Nemotron" title="NVIDIA Nemotron" width="40" height="40"/></a>
 <a href="https://ollama.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ollama/000000/ffffff" alt="Ollama" title="Ollama" width="40" height="40"/></a>
+<a href="https://lmstudio.ai/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/lmstudio/000000/ffffff" alt="LM Studio" title="LM Studio" width="40" height="40"/></a>
 <a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/ggml-org/llama-brand/master/logo/svg/icon/icon-dark-bg.svg" alt="llama.cpp" title="llama.cpp" width="40" height="40"/></a>
 <a href="https://modelcontextprotocol.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/modelcontextprotocol/000000/ffffff" alt="Model Context Protocol" title="Model Context Protocol" width="40" height="40"/></a>
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/></a>
